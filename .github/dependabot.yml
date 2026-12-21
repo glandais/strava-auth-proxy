@@ -7,6 +7,8 @@ updates:
   # internal/integration.
   - package-ecosystem: gomod
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
       day: monday
@@ -25,6 +27,8 @@ updates:
   # runtime stage is FROM scratch and has nothing to bump.
   - package-ecosystem: docker
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
       day: monday
@@ -36,6 +40,8 @@ updates:
   # lands; keeping it here means action pins get maintained from day one.
   - package-ecosystem: github-actions
     directory: /
+    assignees:
+      - "glandais"
     schedule:
       interval: weekly
       day: monday
